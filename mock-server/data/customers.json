@@ -1,0 +1,22 @@
+[
+  {"customer_id":"1","first_name":"John","last_name":"Doe","email":"john1@test.com","phone":"9000000001","address":"Mumbai","date_of_birth":"1995-01-01","account_balance":1000.50,"created_at":"2024-01-01T10:00:00"},
+  {"customer_id":"2","first_name":"Jane","last_name":"Smith","email":"jane2@test.com","phone":"9000000002","address":"Pune","date_of_birth":"1994-02-02","account_balance":2000.00,"created_at":"2024-01-02T10:00:00"},
+  {"customer_id":"3","first_name":"Amit","last_name":"Shah","email":"amit3@test.com","phone":"9000000003","address":"Delhi","date_of_birth":"1993-03-03","account_balance":1500.75,"created_at":"2024-01-03T10:00:00"},
+  {"customer_id":"4","first_name":"Rahul","last_name":"Verma","email":"rahul4@test.com","phone":"9000000004","address":"Nagpur","date_of_birth":"1992-04-04","account_balance":1800.20,"created_at":"2024-01-04T10:00:00"},
+  {"customer_id":"5","first_name":"Priya","last_name":"Singh","email":"priya5@test.com","phone":"9000000005","address":"Indore","date_of_birth":"1991-05-05","account_balance":2200.10,"created_at":"2024-01-05T10:00:00"},
+  {"customer_id":"6","first_name":"Neha","last_name":"Patil","email":"neha6@test.com","phone":"9000000006","address":"Nashik","date_of_birth":"1990-06-06","account_balance":900.00,"created_at":"2024-01-06T10:00:00"},
+  {"customer_id":"7","first_name":"Vikas","last_name":"Gupta","email":"vikas7@test.com","phone":"9000000007","address":"Jaipur","date_of_birth":"1989-07-07","account_balance":1200.30,"created_at":"2024-01-07T10:00:00"},
+  {"customer_id":"8","first_name":"Anjali","last_name":"Mehta","email":"anjali8@test.com","phone":"9000000008","address":"Surat","date_of_birth":"1988-08-08","account_balance":1750.60,"created_at":"2024-01-08T10:00:00"},
+  {"customer_id":"9","first_name":"Rohit","last_name":"Yadav","email":"rohit9@test.com","phone":"9000000009","address":"Lucknow","date_of_birth":"1987-09-09","account_balance":1400.90,"created_at":"2024-01-09T10:00:00"},
+  {"customer_id":"10","first_name":"Pooja","last_name":"Sharma","email":"pooja10@test.com","phone":"9000000010","address":"Bhopal","date_of_birth":"1986-10-10","account_balance":2100.00,"created_at":"2024-01-10T10:00:00"},
+  {"customer_id":"11","first_name":"Arjun","last_name":"Reddy","email":"arjun11@test.com","phone":"9000000011","address":"Hyderabad","date_of_birth":"1985-11-11","account_balance":1600.80,"created_at":"2024-01-11T10:00:00"},
+  {"customer_id":"12","first_name":"Kiran","last_name":"Joshi","email":"kiran12@test.com","phone":"9000000012","address":"Pune","date_of_birth":"1984-12-12","account_balance":1100.40,"created_at":"2024-01-12T10:00:00"},
+  {"customer_id":"13","first_name":"Meena","last_name":"Kumar","email":"meena13@test.com","phone":"9000000013","address":"Chennai","date_of_birth":"1983-01-13","account_balance":1300.55,"created_at":"2024-01-13T10:00:00"},
+  {"customer_id":"14","first_name":"Suresh","last_name":"Nair","email":"suresh14@test.com","phone":"9000000014","address":"Kochi","date_of_birth":"1982-02-14","account_balance":1950.25,"created_at":"2024-01-14T10:00:00"},
+  {"customer_id":"15","first_name":"Ravi","last_name":"Iyer","email":"ravi15@test.com","phone":"9000000015","address":"Bangalore","date_of_birth":"1981-03-15","account_balance":2050.75,"created_at":"2024-01-15T10:00:00"},
+  {"customer_id":"16","first_name":"Sneha","last_name":"Kapoor","email":"sneha16@test.com","phone":"9000000016","address":"Delhi","date_of_birth":"1980-04-16","account_balance":1700.35,"created_at":"2024-01-16T10:00:00"},
+  {"customer_id":"17","first_name":"Deepak","last_name":"Mishra","email":"deepak17@test.com","phone":"9000000017","address":"Varanasi","date_of_birth":"1979-05-17","account_balance":1450.60,"created_at":"2024-01-17T10:00:00"},
+  {"customer_id":"18","first_name":"Sunita","last_name":"Yadav","email":"sunita18@test.com","phone":"9000000018","address":"Patna","date_of_birth":"1978-06-18","account_balance":1550.90,"created_at":"2024-01-18T10:00:00"},
+  {"customer_id":"19","first_name":"Alok","last_name":"Pandey","email":"alok19@test.com","phone":"9000000019","address":"Kanpur","date_of_birth":"1977-07-19","account_balance":1250.45,"created_at":"2024-01-19T10:00:00"},
+  {"customer_id":"20","first_name":"Nisha","last_name":"Agarwal","email":"nisha20@test.com","phone":"9000000020","address":"Kolkata","date_of_birth":"1976-08-20","account_balance":2300.00,"created_at":"2024-01-20T10:00:00"}
+]
